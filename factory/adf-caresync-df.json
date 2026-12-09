@@ -1,0 +1,12 @@
+{
+	"name": "adf-caresync-df",
+	"properties": {
+		"globalParameters": {
+			"email_receipent": {
+				"type": "string",
+				"value": "visheshds234@gmail.com"
+			}
+		}
+	},
+	"location": "centralindia"
+}
