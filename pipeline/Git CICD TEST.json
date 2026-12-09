@@ -1,0 +1,27 @@
+{
+	"name": "Git CICD TEST",
+	"properties": {
+		"activities": [
+			{
+				"name": "Testing Git branch changes",
+				"type": "SetVariable",
+				"dependsOn": [],
+				"policy": {
+					"secureOutput": false,
+					"secureInput": false
+				},
+				"userProperties": [],
+				"typeProperties": {
+					"variableName": "Test",
+					"value": ""
+				}
+			}
+		],
+		"variables": {
+			"Test": {
+				"type": "String"
+			}
+		},
+		"annotations": []
+	}
+}
